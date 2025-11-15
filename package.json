@@ -1,0 +1,26 @@
+{
+  "name": "pokedex-api",
+  "version": "1.0.0",
+  "description": "Pokédex API with user accounts and collection tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:migrate": "node src/data/migrate.js",
+    "db:seed": "node src/data/seed.js"
+  },
+  "keywords": ["pokemon", "api", "rest"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
